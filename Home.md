@@ -1,6 +1,6 @@
 Welcome to the CMPUT404-project-socialdistribution wiki!
 
-#Collaborators
+# Collaborators
 Jerwyn Alqueza [alqueza@ualberta.ca]
 
 Malcolm MacArthur [mimacart@ualberta.ca]
