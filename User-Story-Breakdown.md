@@ -2,21 +2,21 @@
 
 ## Posts (14 stories total):
 ### General:
-* As an author I want to make posts.
+* As an author I want to make posts. [done]
 * As an author I want to edit posts.
-* As an author, posts I make can be in simple plain text
+* As an author, posts I make can be in simple plain text [done]
 * As an author, posts I make can be in markdown (commonMark is good)
 * As an author, I want to pull in my github activity to my “stream”
-* As an author, I want to post posts to my “stream”
+* As an author, I want to post posts to my “stream” [done]
 * As an author, I want to delete my own posts.
-* As an author, other authors cannot modify my data
+* As an author, other authors cannot modify my data [done]
 * As an author, I want to comment on posts that I can access
-* As an author I should be able to browse the public posts of everyone
+* As an author I should be able to browse the public posts of everyone [done]
 * As an author I should be able to browse the posts of others depending on my status
-* As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+* As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images) 
 
 ### Images:
-* As an author, posts I create can link to images.
+* As an author, posts I create can link to images. [done]
 * As a server admin, images can be hosted on my server.
 
 ## Friends (6 stories total):
@@ -28,29 +28,65 @@
 * As an author, I want to know if I have friend requests.
 
 ## Privacy/encryption/permissions (11 stories total):
-* As an author, posts I create be private to me
-* As an author, posts I create be private to another author
-* As an author, posts I create be private to my friends
-* As an author, posts I create be private to friends of friends
-* As an author, posts I create be private to only friends on my host
-* As an author, posts I create can be public (make this the default?)
-* As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication
+* As an author, posts I create be private to me [done]
+* As an author, posts I create be private to another author 
+* As an author, posts I create be private to my friends [done]
+* As an author, posts I create be private to friends of friends [done]
+* As an author, posts I create be private to only friends on my host 
+* As an author, posts I create can be public (make this the default?) [done]
+* As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication 
 * As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-* As a server admin, I can limit nodes connecting to me via authentication.
+* As a server admin, I can limit nodes connecting to me via authentication. 
 * As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 * As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
 
 ## Other (11 stories total):
-* As an author, I want a consistent identity per server
-* As a server admin, I want to host multiple authors on my server
-* As a server admin, I want to share or not share posts with users on other servers.
+* As an author, I want a consistent identity per server [done]
+* As a server admin, I want to host multiple authors on my server [done]
+* As a server admin, I want to share or not share posts with users on other servers. 
 * As a server admin, I want to share or not share images with users on other servers.
-* As an author, I want to be able to use my web-browser to manage my profile
-* As an author, I want to be able to use my web-browser to manage/author my posts
-* As a server admin, I want to be able add, modify, and remove authors.
+* As an author, I want to be able to use my web-browser to manage my profile 
+* As an author, I want to be able to use my web-browser to manage/author my posts [done]
+* As a server admin, I want to be able add, modify, and remove authors. [done]
 * As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
-* As a server admin, I want a restful interface for most operations
+* As a server admin, I want a restful interface for most operations [done]
 * As a server admin, I want to be able to add nodes to share with
 * As a server admin, I want to be able to remove nodes and stop sharing with them.
 
+## Requirements
+** Requirements
 
+   - [ ] Implement the webservice as described in the user stories
+   - [ ] Provide a webservice interface that is restful
+   - [ ] Provide a web UI interface that is usable
+   - [ ] Prove your project by connecting with at least 2 other
+     groups.
+   - [ ] Make a video demo of your blog (desktop-recorder is ok)
+   - [ ] Make a presentation about your blog
+   - [ ] Follow the guidelines in the example-article.json for the
+     URLs and services
+   - [ ] friend querying via POSTs to http://service/friends/userid
+   - [ ] friend2friend querying via GETs to http://service/author/<userid>/friends/<userid>
+   - [ ] implement author profiles via http://service/author/userid
+   - [ ] Enforce some authentication
+     - Consider HTTP Basic Auth
+   - [ ] implement a restful API for http://service/posts/postid
+     - a PUT should insert/update a post
+     - a POST should insert the post 
+     - a GET with a postfixed "postid" should return the post
+     - a GET without a postfixed "postid" should return a list of all "PUBLIC" visibility posts on your node
+     - implement an alias http://service/posts/postid for Winter 2015 term projects.
+   - [ ] FOAF verification involves the 3 hosts of the 3 friends
+     A->B->C assuming A B C reside on different hosts.
+   - [ ] Allow users to accept or reject friend requests
+   - [ ] friend requests can be made by POSTing a friend request to 
+     http://service/friendrequest
+   - [ ] http://service/author/posts (posts that are visible to the currently authenticated user)
+   - [ ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
+   - [ ] Images get the same protection that posts get as they are POSTS   
+   - [ ] example-article.json is adhered to.
+** Take-aways
+   - [ ] 1 Working Website
+   - [ ] 1 Github git repo
+   - [ ] 1 Presentation
+   - [ ] 1 Video
