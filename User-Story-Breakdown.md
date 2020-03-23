@@ -3,12 +3,12 @@
 ## Posts (14 stories total):
 ### General:
 * As an author I want to make posts. [done]
-* As an author I want to edit posts.
+* As an author I want to edit posts. [done]
 * As an author, posts I make can be in simple plain text [done]
-* As an author, posts I make can be in markdown (commonMark is good)
-* As an author, I want to pull in my github activity to my “stream”
-* As an author, I want to post posts to my “stream” [done]
-* As an author, I want to delete my own posts.
+* As an author, posts I make can be in markdown (commonMark is good) 
+* As an author, I want to pull in my github activity to my “stream” [done]
+* As an author, I want to post posts to my “stream” [done] 
+* As an author, I want to delete my own posts. [done]
 * As an author, other authors cannot modify my data [done]
 * As an author, I want to comment on posts that I can access
 * As an author I should be able to browse the public posts of everyone [done]
@@ -17,15 +17,15 @@
 
 ### Images:
 * As an author, posts I create can link to images. [done]
-* As a server admin, images can be hosted on my server.
+* As a server admin, images can be hosted on my server. [done]
 
 ## Friends (6 stories total):
-* As an author, I want to befriend local authors
+* As an author, I want to befriend local authors [done]
 * As an author, I want to befriend remote authors
 * As an author, I want un-befriend local and remote authors
 * As an author, my server will know about my friends
-* As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
-* As an author, I want to know if I have friend requests.
+* As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. [done]
+* As an author, I want to know if I have friend requests. [done]
 
 ## Privacy/encryption/permissions (11 stories total):
 * As an author, posts I create be private to me [done]
